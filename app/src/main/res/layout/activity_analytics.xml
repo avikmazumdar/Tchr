@@ -1,0 +1,48 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Pie Chart -->
+    <com.github.mikephil.charting.charts.PieChart
+        android:id="@+id/pieChart"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Present Section -->
+    <TextView
+        android:id="@+id/txtPresent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Present (0)"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp" />
+
+    <ListView
+        android:id="@+id/listPresent"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:divider="@android:color/darker_gray"
+        android:dividerHeight="1dp" />
+
+    <!-- Absent Section -->
+    <TextView
+        android:id="@+id/txtAbsent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Absent (0)"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp" />
+
+    <ListView
+        android:id="@+id/listAbsent"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:divider="@android:color/darker_gray"
+        android:dividerHeight="1dp" />
+
+</LinearLayout>
