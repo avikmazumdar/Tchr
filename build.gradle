@@ -1,4 +1,16 @@
-// Top-level build file where you can add configuration options common to all sub-projects/modules.
+// Top-level build.gradle (Project level)
+
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url "https://jitpack.io" } // Needed for MPAndroidChart
+    }
+    dependencies {
+        // (Empty now, no Firebase or Google services)
+    }
+}
+
 plugins {
-alias(libs.plugins.android.application) apply false
+    id("com.android.application") version "8.5.2" apply false
 }

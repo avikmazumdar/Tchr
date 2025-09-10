@@ -9,7 +9,7 @@ pluginManagement {
         }
         mavenCentral()
         gradlePluginPortal()
-        maven { url 'https://jitpack.io' } // ✅ Add JitPack here
+        maven { url 'https://jitpack.io' } // ✅ Needed for MPAndroidChart
     }
 }
 
@@ -18,7 +18,7 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
-        maven { url 'https://jitpack.io' } // ✅ And also here
+        maven { url 'https://jitpack.io' } // ✅ Needed for MPAndroidChart
     }
 }
 

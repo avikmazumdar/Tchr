@@ -1,3 +1,11 @@
 <resources>
     <string name="app_name">tchr</string>
+
+    <!-- Button labels -->
+    <string name="btn_scan_qr">Scan QR</string>
+    <string name="btn_manage_students">Manage Students</string>
+    <string name="btn_analytics">Analytics</string>
+
+    <!-- Text placeholders -->
+    <string name="txt_result_placeholder">Result will appear here</string>
 </resources>

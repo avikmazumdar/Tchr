@@ -32,4 +32,14 @@
         android:text="Present: 0/0"
         android:paddingTop="16dp"
         android:textSize="16sp"/>
+
+    <!-- ✅ New button for saving GPS location -->
+    <Button
+        android:id="@+id/btnSetLocation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Set Classroom Location"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="@android:color/holo_blue_dark"
+        android:textColor="@android:color/white"/>
 </LinearLayout>
